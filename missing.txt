@@ -1,0 +1,6 @@
+NaN(Not a Number)
+None (for object data type)
+
+isnull()
+True-NaN
+False- value is present

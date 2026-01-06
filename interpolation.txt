@@ -1,0 +1,17 @@
+10
+20
+NaN # estimated 30
+40
+50
+
+only numerical columns
+use:
+1-preserve data integrity
+2-smooth trends
+3-avoid data loss
+
+interpolate()
+
+1- time series data
+2- numeric data with trends
+3- avoid dropping
